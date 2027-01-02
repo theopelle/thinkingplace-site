@@ -1,0 +1,770 @@
+{
+ "2026-11": {
+  "question": "Do we need rules to be good?",
+  "wayIn": "Think of a rule you broke, or kept, this month.",
+  "pair": [
+   "Zhuangzi",
+   "Spinoza"
+  ],
+  "disagreement": "Rules spoil what is natural, or rules we understand set us free.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 328,
+    "voice": "Dhammapada",
+    "line": "Being good is each person's own work.",
+    "words": "Purity and impurity belong to oneself, no one can purify another.",
+    "pushedBy": "Spinoza",
+    "dates": [
+     "2026-11-20"
+    ],
+    "whole": false
+   },
+   {
+    "order": 2,
+    "id": 509,
+    "voice": "Mencius",
+    "line": "An inner sense of shame matters most.",
+    "words": "The sense of shame is to a man of great importance.",
+    "pushedBy": "Zhuangzi",
+    "dates": [
+     "2026-11-18"
+    ],
+    "whole": true
+   },
+   {
+    "order": 3,
+    "id": 464,
+    "voice": "Zhuangzi",
+    "line": "Rules spoil what is natural.",
+    "words": "Horses can with their hoofs tread on the hoarfrost and snow, and with their hair withstand the wind and cold; … they prance with their legs and leap:—this is the true nature of horses.",
+    "pushedBy": "Spinoza",
+    "dates": [
+     "2026-11-29"
+    ],
+    "whole": false
+   },
+   {
+    "order": 4,
+    "id": 191,
+    "voice": "Spinoza",
+    "line": "Good laws free us when we understand them.",
+    "words": "The man, who is guided by reason, does not obey through fear.",
+    "pushedBy": "Zhuangzi",
+    "dates": [
+     "2026-11-17"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2026-12": {
+  "question": "Is the struggle the best part?",
+  "wayIn": "Think of something you worked hard for this year, and how it felt to get there.",
+  "pair": [
+   "William James",
+   "Omar Khayyam"
+  ],
+  "disagreement": "Striving is what makes us feel alive, or striving steals the sweetness of today.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 51,
+    "voice": "Seneca",
+    "line": "Hardship becomes pleasure with habit.",
+    "words": "…by degrees men find pleasure in doing what they were first driven to do by necessity.",
+    "pushedBy": "Omar Khayyam",
+    "dates": [
+     "2026-12-01"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 586,
+    "voice": "Omar Khayyam",
+    "line": "Stop fretting and enjoy today.",
+    "words": "Unborn To-morrow, and dead Yesterday / Why fret about them if To-day be sweet!",
+    "pushedBy": "William James",
+    "dates": [
+     "2026-12-08"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 227,
+    "voice": "Pascal",
+    "line": "Always striving, we never actually live.",
+    "words": "Thus we never live, but hope to live, and while we always lay ourselves out to be happy, it is inevitable that we can never be so.",
+    "pushedBy": "William James",
+    "dates": [
+     "2026-12-23"
+    ],
+    "whole": true
+   },
+   {
+    "order": 4,
+    "id": 239,
+    "voice": "William James",
+    "line": "Struggle is what makes us feel alive.",
+    "words": "Need and struggle are what excite and inspire us; our hour of triumph is what brings the void.",
+    "pushedBy": "Omar Khayyam",
+    "dates": [
+     "2026-12-11"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-01": {
+  "question": "Who judges better, the many or the one?",
+  "wayIn": "Think of a time you went along with a group, or stood against one.",
+  "pair": [
+   "Aristotle",
+   "John Stuart Mill"
+  ],
+  "disagreement": "The group sees more together, or the lone voice may be the one who is right.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 309,
+    "voice": "Dhammapada",
+    "line": "The wise aren't moved by others' opinions.",
+    "words": "As a solid rock is not shaken by the wind, wise people falter not amidst blame and praise.",
+    "pushedBy": "Aristotle",
+    "dates": [
+     "2027-01-10"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 130,
+    "voice": "Aristotle",
+    "line": "Together, the many see more than one.",
+    "words": "…a multitude is a better judge of many things than any individual.",
+    "pushedBy": "John Stuart Mill",
+    "dates": [
+     "2027-01-11"
+    ],
+    "whole": true
+   },
+   {
+    "order": 3,
+    "id": 160,
+    "voice": "John Stuart Mill",
+    "line": "No majority may silence a lone voice.",
+    "words": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+    "pushedBy": "Aristotle",
+    "dates": [
+     "2027-01-09"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-02": {
+  "question": "Is a good life a quiet one?",
+  "wayIn": "Think of a risk you took, or turned down, recently.",
+  "pair": [
+   "Kenkō",
+   "William James"
+  ],
+  "disagreement": "Peace and leisure, or risk and commitment.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 138,
+    "voice": "Cephalus, in Plato's Republic",
+    "line": "Calm comes when desire lets go.",
+    "words": "Old age has a great sense of calm and freedom; when the passions relax their hold…",
+    "pushedBy": "William James",
+    "dates": [
+     "2027-02-28"
+    ],
+    "whole": false
+   },
+   {
+    "order": 2,
+    "id": 522,
+    "voice": "Kenkō",
+    "line": "Leisure and solitude are good in themselves.",
+    "words": "Free from surrounding cares, it is good merely to be alone.",
+    "pushedBy": "William James",
+    "dates": [
+     "2027-02-25"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 240,
+    "voice": "William James",
+    "line": "We only truly live by taking risks.",
+    "words": "It is only by risking our persons from one hour to another that we live at all.",
+    "pushedBy": "Kenkō",
+    "dates": [
+     "2027-02-24"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-03": {
+  "question": "Should we tend our own garden, or the common one?",
+  "wayIn": "Think of something in your street, workplace or town that nobody takes care of.",
+  "pair": [
+   "Voltaire",
+   "Rousseau"
+  ],
+  "disagreement": "Tend what is within reach, or shared affairs fall to whoever still cares.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 118,
+    "voice": "Aristotle",
+    "line": "We flourish only among others.",
+    "words": "Man is by nature a social being.",
+    "pushedBy": "Marcus Aurelius",
+    "dates": [
+     "2027-03-29"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 14,
+    "voice": "Marcus Aurelius",
+    "line": "Mind your own conduct, not your neighbour's.",
+    "words": "How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself.",
+    "pushedBy": "Rousseau",
+    "dates": [
+     "2027-03-03"
+    ],
+    "whole": true
+   },
+   {
+    "order": 3,
+    "id": 611,
+    "voice": "Voltaire",
+    "line": "Tend what is within reach.",
+    "words": "\"I also know,\" said Candide, \"that we must cultivate our garden.\"",
+    "pushedBy": "Rousseau",
+    "dates": [
+     "2027-03-11"
+    ],
+    "whole": true
+   },
+   {
+    "order": 4,
+    "id": 617,
+    "voice": "Rousseau",
+    "line": "Shared affairs need everyone's care.",
+    "words": "As soon as anyone says of public affairs, \"What does it matter to me?\", the state should be counted as lost.",
+    "pushedBy": "Voltaire",
+    "dates": [
+     "2027-03-26"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-04": {
+  "question": "Does happiness come from getting what we want?",
+  "wayIn": "Think of the last thing you wanted badly, and what happened when you got it, or didn't.",
+  "pair": [
+   "Émilie du Châtelet",
+   "Epicurus"
+  ],
+  "disagreement": "Feed your passions, or learn where desire should stop.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 86,
+    "voice": "Epicurus",
+    "line": "Desire has no limit unless the mind sets one.",
+    "words": "The flesh assumes the limits of pleasure to be infinite, and only infinite time would satisfy it.",
+    "pushedBy": "Émilie du Châtelet",
+    "dates": [
+     "2027-04-03"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 28,
+    "voice": "Boethius",
+    "line": "Happiness depends on how we see things.",
+    "words": "…nothing is wretched, but thinking makes it so, and conversely every lot is happy if borne with equanimity.",
+    "pushedBy": "Émilie du Châtelet",
+    "dates": [
+     "2027-04-15"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 194,
+    "voice": "Émilie du Châtelet",
+    "line": "Satisfied passions are what make us happy.",
+    "words": "We are happy only through tastes or passions that are satisfied.",
+    "pushedBy": "Epicurus",
+    "dates": [
+     "2027-04-04"
+    ],
+    "whole": true
+   },
+   {
+    "order": 4,
+    "id": 156,
+    "voice": "Kant",
+    "line": "We can't even say what would make us happy.",
+    "words": "The notion of happiness is so indefinite that although every man wishes to attain it, yet he never can say definitely and consistently what it is that he really wishes and wills.",
+    "pushedBy": "Émilie du Châtelet",
+    "dates": [
+     "2027-04-22"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-05": {
+  "question": "Should the head rule the heart?",
+  "wayIn": "Think of a choice you made this month with your head, or with your heart.",
+  "pair": [
+   "Al-Ghazali",
+   "Vauvenargues"
+  ],
+  "disagreement": "Reason should keep the passions in their place, or great thoughts start in the heart.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 332,
+    "voice": "Dhammapada",
+    "line": "Rein in anger before it runs away with you.",
+    "words": "He who holds back rising anger like a rolling chariot, him I call a real driver",
+    "pushedBy": "Vauvenargues",
+    "dates": [
+     "2027-05-14"
+    ],
+    "whole": false
+   },
+   {
+    "order": 2,
+    "id": 16,
+    "voice": "Epictetus",
+    "line": "Our opinions, not events, are what upset us.",
+    "words": "Men are disturbed not by the things which happen, but by the opinions about the things",
+    "pushedBy": "Vauvenargues",
+    "dates": [
+     "2027-05-28"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 561,
+    "voice": "Al-Ghazali",
+    "line": "Reason should keep the passions in their place.",
+    "words": "Reason may be called the vizier, or prime minister, passion the revenue-collector",
+    "pushedBy": "Vauvenargues",
+    "dates": [
+     "2027-05-08"
+    ],
+    "whole": false
+   },
+   {
+    "order": 4,
+    "id": 631,
+    "voice": "Vauvenargues",
+    "line": "The best thinking starts in the heart.",
+    "words": "Great thoughts come from the heart.",
+    "pushedBy": "Al-Ghazali",
+    "dates": [
+     "2027-05-11"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-06": {
+  "question": "Does only the present matter?",
+  "wayIn": "Think of a memory you keep going back to, or a plan you keep thinking about.",
+  "pair": [
+   "Arthur Schopenhauer",
+   "Epicurus"
+  ],
+  "disagreement": "Live in the present alone, or carry the good past with you.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 79,
+    "voice": "Epicurus",
+    "line": "Remembering past joys keeps us young.",
+    "words": "He who forgets the good things he had yesterday becomes an old man today.",
+    "pushedBy": "Arthur Schopenhauer",
+    "dates": [
+     "2027-06-24"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 586,
+    "voice": "Omar Khayyam",
+    "line": "Yesterday and tomorrow aren't worth the worry.",
+    "words": "Unborn To-morrow, and dead Yesterday / Why fret about them if To-day be sweet!",
+    "pushedBy": "Epicurus",
+    "dates": [
+     "2027-06-27"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 541,
+    "voice": "Kamo no Chōmei",
+    "line": "The past keeps us company.",
+    "words": "When on a calm night the moon shines in at my window, I think with yearning of the men of old.",
+    "pushedBy": "Arthur Schopenhauer",
+    "dates": [
+     "2027-06-22"
+    ],
+    "whole": true
+   },
+   {
+    "order": 4,
+    "id": 231,
+    "voice": "Arthur Schopenhauer",
+    "line": "The present is all that is real.",
+    "words": "…the present is the only reality, the only certainty.",
+    "pushedBy": "Epicurus",
+    "dates": [
+     "2027-06-07"
+    ],
+    "whole": false
+   }
+  ]
+ },
+ "2027-07": {
+  "question": "Should we change ourselves, or the world?",
+  "wayIn": "Think of something you wish were different, in you or around you.",
+  "pair": [
+   "René Descartes",
+   "Aristotle"
+  ],
+  "disagreement": "Master yourself and accept the world, or take your turn in running it.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 128,
+    "voice": "Aristotle",
+    "line": "A citizen takes a turn at running the city.",
+    "words": "And a citizen is one who shares in governing and being governed.",
+    "pushedBy": "René Descartes",
+    "dates": [
+     "2027-07-20"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 182,
+    "voice": "René Descartes",
+    "line": "Change your desires, not the world.",
+    "words": "…to endeavor always to conquer myself rather than fortune, and change my desires rather than the order of the world …",
+    "pushedBy": "Aristotle",
+    "dates": [
+     "2027-07-23"
+    ],
+    "whole": true
+   },
+   {
+    "order": 3,
+    "id": 634,
+    "voice": "Denis Diderot",
+    "line": "Great passions lead to great things.",
+    "words": "…only the passions, and great passions, can raise the soul to great things.",
+    "pushedBy": "René Descartes",
+    "dates": [
+     "2027-07-19"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-08": {
+  "question": "Where does real knowledge come from?",
+  "wayIn": "Think of something you are sure of. How did you come to know it?",
+  "pair": [
+   "Laozi",
+   "David Hume"
+  ],
+  "disagreement": "Understanding comes from within, or belief should follow the evidence.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 426,
+    "voice": "Laozi",
+    "line": "Understanding comes from within, not from outside.",
+    "words": "The farther that one goes out from himself, the less he knows.",
+    "pushedBy": "David Hume",
+    "dates": [
+     "2027-08-14"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 175,
+    "voice": "David Hume",
+    "line": "Believe only as far as the evidence goes.",
+    "words": "A wise man, therefore, proportions his belief to the evidence.",
+    "pushedBy": "Laozi",
+    "dates": [
+     "2027-08-08"
+    ],
+    "whole": true
+   },
+   {
+    "order": 3,
+    "id": 392,
+    "voice": "Rabindranath Tagore",
+    "line": "The deepest truths go beyond words.",
+    "words": "The small truth has words that are clear; the great truth has great silence.",
+    "pushedBy": "David Hume",
+    "dates": [
+     "2027-08-13"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-09": {
+  "question": "Can we change who we are?",
+  "wayIn": "Think of a habit you changed this year, or tried to.",
+  "pair": [
+   "Aristotle",
+   "Marcus Aurelius"
+  ],
+  "disagreement": "We change slowly, act by act, or we can simply decide to be good now.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 121,
+    "voice": "Heraclitus",
+    "line": "Everything keeps changing, like a river.",
+    "words": "You could not step twice in the same rivers",
+    "pushedBy": "Aristotle",
+    "dates": [
+     "2027-09-30"
+    ],
+    "whole": false
+   },
+   {
+    "order": 2,
+    "id": 311,
+    "voice": "Dhammapada",
+    "line": "Small deeds add up, little by little.",
+    "words": "Even by the falling of water-drops a water-pot is filled",
+    "pushedBy": "Marcus Aurelius",
+    "dates": [
+     "2027-09-03"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 109,
+    "voice": "Aristotle",
+    "line": "We become what we repeatedly do.",
+    "words": "We become just by doing just acts",
+    "pushedBy": "Marcus Aurelius",
+    "dates": [
+     "2027-09-16"
+    ],
+    "whole": false
+   },
+   {
+    "order": 4,
+    "id": 10,
+    "voice": "Marcus Aurelius",
+    "line": "Stop talking about being good, and be good.",
+    "words": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+    "pushedBy": "Aristotle",
+    "dates": [
+     "2027-09-28"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-10": {
+  "question": "What makes a life full?",
+  "wayIn": "Think of a day that felt full. What filled it?",
+  "pair": [
+   "Rousseau",
+   "John Stuart Mill"
+  ],
+  "disagreement": "Feel your own life to the full, or find happiness by aiming beyond yourself.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 427,
+    "voice": "Laozi",
+    "line": "Giving to others makes us richer.",
+    "words": "The more that he expends for others, the more does he possess of his own.",
+    "pushedBy": "Rousseau",
+    "dates": [
+     "2027-10-29"
+    ],
+    "whole": true
+   },
+   {
+    "order": 2,
+    "id": 618,
+    "voice": "Rousseau",
+    "line": "To live most is to feel life most.",
+    "words": "The person who has lived the most is not the one who has counted the most years, but the one who has most felt life.",
+    "pushedBy": "John Stuart Mill",
+    "dates": [
+     "2027-10-12"
+    ],
+    "whole": true
+   },
+   {
+    "order": 3,
+    "id": 163,
+    "voice": "John Stuart Mill",
+    "line": "Happiness comes when we aim at something else.",
+    "words": "Those only are happy (I thought) who have their minds fixed on some object other than their own happiness",
+    "pushedBy": "Rousseau",
+    "dates": [
+     "2027-10-30"
+    ],
+    "whole": false
+   },
+   {
+    "order": 4,
+    "id": 289,
+    "voice": "George Eliot",
+    "line": "Quiet, unnoticed lives do the world much good.",
+    "words": "the growing good of the world is partly dependent on unhistoric acts",
+    "pushedBy": "Rousseau",
+    "dates": [
+     "2027-10-23"
+    ],
+    "whole": false
+   }
+  ]
+ },
+ "2027-11": {
+  "question": "Should we always say what we think?",
+  "wayIn": "Think of something you held back from saying recently.",
+  "pair": [
+   "John Stuart Mill",
+   "Erasmus"
+  ],
+  "disagreement": "Every view deserves a hearing, or some words only do harm out of place.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 429,
+    "voice": "Zhuangzi",
+    "line": "Some people can't take in what lies beyond them.",
+    "words": "You cannot speak of ocean to a well-frog",
+    "pushedBy": "John Stuart Mill",
+    "dates": [
+     "2027-11-12"
+    ],
+    "whole": false
+   },
+   {
+    "order": 2,
+    "id": 291,
+    "voice": "Erasmus",
+    "line": "Criticism out of place does more harm than good.",
+    "words": "…so is there nothing more indiscreet than an unreasonable reproof.",
+    "pushedBy": "John Stuart Mill",
+    "dates": [
+     "2027-11-27"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 201,
+    "voice": "John Stuart Mill",
+    "line": "Silencing anyone means claiming we can't be wrong.",
+    "words": "All silencing of discussion is an assumption of infallibility.",
+    "pushedBy": "Erasmus",
+    "dates": [
+     "2027-11-09"
+    ],
+    "whole": true
+   }
+  ]
+ },
+ "2027-12": {
+  "question": "Should we keep chasing knowledge?",
+  "wayIn": "Think of something you have always wanted to understand, and never quite have.",
+  "pair": [
+   "Omar Khayyam",
+   "René Descartes"
+  ],
+  "disagreement": "Great books bring us the best minds, or all the argument leaves us where we started.",
+  "status": "Ready",
+  "voices": [
+   {
+    "order": 1,
+    "id": 469,
+    "voice": "Confucius",
+    "line": "Keep the old knowledge alive while gaining new.",
+    "words": "If a man keeps cherishing his old knowledge, so as continually to be acquiring new",
+    "pushedBy": "Omar Khayyam",
+    "dates": [
+     "2027-12-02"
+    ],
+    "whole": false
+   },
+   {
+    "order": 2,
+    "id": 581,
+    "voice": "Omar Khayyam",
+    "line": "All that learned argument led nowhere.",
+    "words": "heard great Argument / About it and about: but evermore / Came out by the same Door as in I went.",
+    "pushedBy": "René Descartes",
+    "dates": [
+     "2027-12-17"
+    ],
+    "whole": false
+   },
+   {
+    "order": 3,
+    "id": 183,
+    "voice": "René Descartes",
+    "line": "Good books let us talk with great minds.",
+    "words": "…the perusal of all excellent books is, as it were, to interview with the noblest men of past ages …",
+    "pushedBy": "Omar Khayyam",
+    "dates": [
+     "2027-12-27"
+    ],
+    "whole": true
+   }
+  ]
+ }
+}
